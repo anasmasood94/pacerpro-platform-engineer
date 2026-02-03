@@ -1,0 +1,3 @@
+_sourceCategory=webapp
+| parse "endpoint=* response_time=*" as endpoint, response_time
+| where endpoint = "/api/data" and response_time > 3
